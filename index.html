@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>语音数字人开发框架</title>
+    <style>
+      :root { color-scheme: light; }
+      body {
+        margin: 0;
+        font-family: "Noto Sans SC", "PingFang SC", sans-serif;
+        background: #f6f4ef;
+        color: #1f2430;
+        line-height: 1.7;
+      }
+      main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+      h1 { font-size: 32px; margin: 0 0 12px; }
+      h2 { font-size: 20px; margin: 32px 0 8px; }
+      p, li { font-size: 16px; }
+      .lead { color: #3d4556; }
+      a.download {
+        display: inline-block;
+        margin: 8px 0 4px;
+        padding: 12px 18px;
+        background: #1f2430;
+        color: white;
+        text-decoration: none;
+        border-radius: 10px;
+      }
+      pre {
+        white-space: pre-wrap;
+        background: white;
+        border: 1px solid #e4dfd4;
+        border-radius: 10px;
+        padding: 14px 16px;
+        font-size: 14px;
+      }
+      code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>语音数字人开发框架</h1>
+      <p class="lead">这是一个完整的开发框架。下载下面这一个压缩包，按步骤交给你自己的 AI，让它基于包里的技术文档继续开发。</p>
+
+      <h2>1. 下载这一个压缩包</h2>
+      <p>只需要下载这一个文件，不用再拼分卷。</p>
+      <p><a class="download" href="数字人开发框架.zip" download>下载 数字人开发框架.zip</a></p>
+
+      <h2>2. 解压</h2>
+      <p>解压后得到文件夹 <code>数字人开发框架</code>。先打开其中的 <code>00-操作目录.md</code>。</p>
+
+      <h2>3. 交给你的 AI</h2>
+      <p>把解压后的整个文件夹交给你的 AI 产品，并发送下面这段话：</p>
+      <pre>请阅读这个文件夹里的《给AI的启动提示词.md》，再阅读《PRD.md》和《00-操作目录.md》。
+以这些技术文档为依据，在 source/ 现有框架上开发这个网页语音数字人。
+不要另起一套无关的产品。
+知识库是空的，主讲人输入框也是空的，不要填入别人的姓名或照片。
+主讲人由使用者在知识库页面 /admin 最上方的输入框里自行填写和修改。
+口型保持按声音逐帧生成的视频。
+完成后告诉我改了哪些文件、怎样启动、用哪些问题验收。</pre>
+
+      <h2>4. 安装并打开知识库</h2>
+      <p>按 <code>00-操作目录.md</code> 安装依赖并启动。启动后先打开知识库：</p>
+      <pre>http://127.0.0.1:8013/admin</pre>
+
+      <h2>5. 填写主讲人</h2>
+      <p>知识库页面最上方有「主讲人」输入框。点进去填写名字、身份和自我介绍，然后保存。这里没有预置任何人，之后也可以随时改。</p>
+
+      <h2>6. 放入知识库内容</h2>
+      <p>第一份可以导入 <code>模板/知识库-主讲人说明.md</code>，把里面的空填成这位主讲人的说明。然后再导入分享稿、讲稿或逐字稿。</p>
+
+      <h2>7. 打开对话页检查</h2>
+      <pre>http://127.0.0.1:8013/</pre>
+      <p>先问「你是谁」。回答应当是输入框里保存的主讲人。</p>
+    </main>
+  </body>
+</html>
